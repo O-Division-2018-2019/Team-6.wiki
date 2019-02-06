@@ -32,22 +32,23 @@
 |5||
 ## 1.2 Prioritize the identified design objectives
     Priority among various objectives is set through technique called Pair-wise Comparison chart(PCC)
-|Objectives|safe|low cost|performance|size and weight|score|
-|----------|-|-|-|-|
-|Safe|***||||
-|low cost||***|||
-|performance|||***||
-|
+|Objectives|safety|Budget|performance|size and weight|score|
+|----------|----|------|-----------|---------------|-----|
+|Safety|***|1|0|1|2|
+|Budget|0|***|0|1|1|
+|performance|1|1|***|1|3|
+|size and weight|0|0|0|****|0|
+
 Rank the ojectives in order of decreasing value of importance and the list is
-1. 
-1. 
-1. 
-1.
-1. 
+1. Performance
+1. Safety
+1. Budget
+1. Size and weight
+
 Based on the information gathered through interaction with client,initial survey and completing phase 
 ### 1.1 the prolem defination is formulated as follows
 _Problem defination version 1.1_ 
-
+   
 
 
 
