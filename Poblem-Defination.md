@@ -11,7 +11,7 @@
 |What is our Time constraints for our project|3 months|C|
 |Do you require any indication while shifting from one tune to the other?|Yes|F|
 |Do you want it to be remote controlled or automatic?|remote controlled|O|
-|Do you want the robot to be fixed with instrument|Yes|O|
+|Do you want the robot to be fixed or removable with instrument|Removable|O|
 
 ## Obtain the information through basic survey and customer interaction and arrive at requirements
 |Sl. no.|Observations and from literature survey| Requirements |
@@ -28,10 +28,12 @@
 |1|Robot should play Guitar|
 |2|Robot should be affordable and safe|
 |3|Robot should be compact|
-|4||
-|5||
+|4|Robot should be remote controlled|
+|5|The robot should be detachable from the instrument|
 ## 1.2 Prioritize the identified design objectives
-    Priority among various objectives is set through technique called Pair-wise Comparison chart(PCC)
+ 
+ Priority among various objectives is set through technique called Pair-wise Comparison chart(PCC)
+
 |Objectives|safety|Budget|performance|size and weight|score|
 |----------|----|------|-----------|---------------|-----|
 |Safety|***|1|0|1|2|
@@ -45,23 +47,29 @@ Rank the ojectives in order of decreasing value of importance and the list is
 1. Budget
 1. Size and weight
 
-Based on the information gathered through interaction with client,initial survey and completing phase 
-### 1.1 the prolem defination is formulated as follows
-_Problem defination version 1.1_ 
+Based on the information gathered through interaction with client, initial survey and completing phase 
+### 1.1 the problem definition is formulated as follows
+_Problem definition version 1.1_ 
    
-
+Design a robot which plays guitar for upcoming event to entertain audience which is  remote controlled, affordable.
 
 
 ### 1.3 _Identify constraints_
 1. Cost of robot should not exceed 4000
 1. The robot should play minimum of 3 minutes
-_Problem defination version1.2_
+1. The weight should not exceed 3kg
+
+_Problem definition version1.2_
+ 
+Design a robot which plays guitar for upcoming event to entertain audience which is  remote controlled, affordable.
+The cost of it should not be more than  
 
 ### Establish Functions
 1. 
 1. 
 1.
+
 _Problem defination version1.3_
-aef
+
 
  
