@@ -1,12 +1,12 @@
 # Problem Definition
 |Questions|Answers|O/C/F|
 |---------|-------|-----|
-|Do you need a robot musician for a specified instrument|Yes Guitar or drumpad?|O|
-|What size do you prefer it to be?|20*10inches|C|
+|Do you need a robot musician for a specified instrument?|Yes Guitar or drum pad|O|
+|What size do you prefer it to be?|20*10 inches|C|
 |How long do you want the robot to play music?|Minimum 3 to 7 minutes|C| 
 |What is your budget?|4000|C|
 |Do you want a display screen for music played?|Yes|F|
-|what should be the weight of the machine?|not more than 3kg|C|
+|what should be the weight of the machine?|not more than 3 kg|C|
 |For what age group do you want this robot?|Above 16|O|
 |What is the Time constraints for our project?|3 months|C|
 |Do you require any indication while shifting from one tune to the other?|Yes|F|
@@ -22,8 +22,8 @@
 |1|Based on client's need robot should perform different instruments|Robot should play Guitar|
 |2|Based on client's need price should not exceed 4000|Prepare robot within 4000|
 |3|According to client robot should perform minimum for 3 minutes|Robot should function for 4-7 minutes|
-|4|Based on clients need robot should be easily shifted from one place to another|Robot weight must not exceed 3kg|
-
+|4|Based on clients need robot should be easily shifted from one place to another|Robot weight must not exceed 3 kg|
+|5||
 ## 1.1 Identify client's objectives
 ### Step 1: Prepare a list of design objectives
 |Sl. no.| Objectives | 
@@ -33,7 +33,8 @@
 |3|Robot should be compact|
 |4|Robot should be remote controlled|
 |5|Robot should be of the size of instrument|
-## 1.2 Prioritize the identified design objectives 
+
+## 1.2 Prioritise the identified design objectives 
  
  Priority among various objectives is set through technique called Pair-wise Comparison chart(PCC)
 
@@ -44,7 +45,7 @@
 |performance|1|1|***|1|3|
 |size and weight|0|0|0|****|0|
 
-Rank the ojectives in order of decreasing value of importance and the list is
+Rank the objectives in order of decreasing value of importance and the list is
 1. Performance
 1. Safety
 1. Budget
@@ -60,11 +61,11 @@ Design a robot which plays guitar for upcoming event to entertain audience which
 ### 1.3 _Identify constraints_
 1. Cost of robot should not exceed 4000.
 1. The robot should play minimum of 3 minutes.
-1. The weight should not exceed 3kg.
+1. The weight should not exceed 3 kg.
 1. The project should be completed within 3 months.
-1. The size of the robot should be small (20*10inches)
+1. The size of the robot should be small (20*10 inches)
 
-_Problem definition version1.2_
+_Problem definition version 1.2_
  
 Design a robot which plays guitar for upcoming event to entertain audience which is  remote controlled, affordable.
 The cost of it should not exceed 4000.The weight should be less than 3kg so that it can be moved from one place to another. The robot must be completed within 3 months and also size must not be more than 20*10 inches.   
@@ -76,7 +77,7 @@ The cost of it should not exceed 4000.The weight should be less than 3kg so that
 1. Battery backup required.
 1. The robot should be detachable with its instrument. 
 
- _Problem defination version1.3_
+ _Problem definition version 1.3_
 
 Design a robot which plays guitar for upcoming event to entertain audience which is  remote controlled, affordable.
 The cost of it should not exceed 4000.The weight should be less than 3kg so that it can be moved from one place to another. The robot must be completed within 3 months and also size must not be more than 20*10 inches.Some extra features included are battery backup, a display screen. The robot rotates in 360 degree as well as detachable from its components.      
