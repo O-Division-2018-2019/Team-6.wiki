@@ -2,16 +2,17 @@
 |Questions|Answers|O/C/F|
 |---------|-------|-----|
 |Do you need a robot musician for a specified instrument|Yes Guitar or drumpad|O|
-|What is the size do you prefer it to be|20*10inches|F|
+|What size do you prefer it to be|20*10inches|C|
 |How long do you want the robot to play music|Minimum 3 to 7 minutes|C| 
 |What is your budget|4000|C|
 |Do you want a display screen for music played|Yes|F|
 |what should be the weight of the machine?|not more than 3kg|C|
 |For what age group do you want this robot|Above 16|O|
-|What is our Time constraints for our project|3 months|C|
+|What is the Time constraints for our project|3 months|C|
 |Do you require any indication while shifting from one tune to the other?|Yes|F|
-|Do you want it to be remote controlled or automatic?|remote controlled|O|
+|Do you want it to be remote controlled??|Yes|O|
 |Do you want the robot to be fixed or removable with instrument|Removable|O|
+|||||
 
 ## Obtain the information through basic survey and customer interaction and arrive at requirements
 |Sl. no.|Observations and from literature survey| Requirements |
@@ -58,6 +59,7 @@ Design a robot which plays guitar for upcoming event to entertain audience which
 1. Cost of robot should not exceed 4000
 1. The robot should play minimum of 3 minutes
 1. The weight should not exceed 3kg
+1. 
 
 _Problem definition version1.2_
  
