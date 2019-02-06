@@ -11,7 +11,7 @@
 |What is the Time constraints for our project|3 months|C|
 |Do you require any indication while shifting from one tune to the other?|Yes|F|
 |Do you want it to be remote controlled??|Yes|O|
-|Do you want the robot to be fixed or removable with instrument|Removable|O|
+|Do you want the robot to be detachable from the instrument?|Removable|O|
 |Do you need robot to rotate in any direction?|Yes|F|
 |Do you need any battery backup for the robot|Yes|F|
 
