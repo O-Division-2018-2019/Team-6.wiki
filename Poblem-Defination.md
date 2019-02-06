@@ -1,40 +1,44 @@
 # Problem Definition
-|Sl. no.|questions|Answers|O/C/F|
-|-------|---------|-------|-----|
-|1|Do you need a robot musician for a specified instrument|Yes Guitar or drumpad|O|
-|2|What is the size do you prefer it to be|20*10inches|F|
-|3|How long do you want the robot to play music|Minimum 3 to 7 minutes|C| 
-|4|What is your budget|4000|C|
-|6|Do you want a display screen for music played|Yes|F|
-|7|For what age group do you want this robot|Above 16|O|
-|8|What is our Time constraints for our project|3 months|C|
-|9|
+|questions|Answers|O/C/F|
+|---------|-------|-----|
+|Do you need a robot musician for a specified instrument|Yes Guitar or drumpad|O|
+|What is the size do you prefer it to be|20*10inches|F|
+|How long do you want the robot to play music|Minimum 3 to 7 minutes|C| 
+|What is your budget|4000|C|
+|Do you want a display screen for music played|Yes|F|
+|what should be the weight of the machine?|not more than 3kg|C|
+|For what age group do you want this robot|Above 16|O|
+|What is our Time constraints for our project|3 months|C|
+|Do you require any indication while shifting from one tune to the other?|Yes|F|
+|Do you want it to be remote controlled or automatic?|remote controlled|O|
+|Do you want the robot to be fixed with instrument|Yes|O|
+
 ## Obtain the information through basic survey and customer interaction and arrive at requirements
 |Sl. no.|Observations and from literature survey| Requirements |
 |-------|---------------------------------------|--------------|
-|1|||
-|2|||
-|3|||
-|4|||
-|5|||
+|1|Based on client's need robot should perform different instruments|Robot should play Guitar|
+|2|Based on client's need price should not exceed 4000|Prepare robot within 4000|
+|3|According to client robot should perform minimum for 3 minutes|Robot should function for 4-7 minutes|
+|4|Based on clients need robot should be easily shifted from one place to another|Robot weight must not exceed 3kg|
+
 ## 1.1 Identify client's objectives
 ### Step 1: Prepare a list of design objectives
 |Sl. no.| Objectives | 
 |-------|------------|
-|1||
-|2||
-|3||
+|1|Robot should play Guitar|
+|2|Robot should be affordable and safe|
+|3|Robot should be compact|
 |4||
 |5||
 ## 1.2 Prioritize the identified design objectives
     Priority among various objectives is set through technique called Pair-wise Comparison chart(PCC)
-|Objectives|-|-|-|-|
+|Objectives|safe|low cost|performance|size and weight|score|
 |----------|-|-|-|-|
-|||||
-|||||
-|||||
-
-Rank the ojectivse in order of decreasing value of importance and the list is
+|Safe|***||||
+|low cost||***|||
+|performance|||***||
+|
+Rank the ojectives in order of decreasing value of importance and the list is
 1. 
 1. 
 1. 
