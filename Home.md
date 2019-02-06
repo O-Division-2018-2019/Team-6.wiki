@@ -37,6 +37,17 @@ Shimon, the robotic marimba player, can listen to, understand, collaborate with,
 
 There are robots specialized to play pianos at hotels and recreational centers. Robotic pianos include pianos played by robots and also automated pianos.A German scientist devised a method to press the keys by positioning electromagnets close to the piano and and making them come down by themselves and produce sound.Later the developers started using motors to tune the keys and set them to desired frequencies. This can be played by human performer in semi-automatic mode. Another way to play them is the humanoid technique in which engineers model the entire human body in performing an instrument. 
 
+## 4.What all components & sub-components do you feel are needed for your project? List out each component with details you have found out (details can include working principle, constructions, interaction aspects).
+|Sl.no|Components/parts used|Mechanism /principle identified|
+|-----|---------------------|-------------------------------|
+||electronics/mechanical||
+|1|arduino mega|The MEGA 2560 is designed for more complex projects.With 54 digital I/O pins, 16 analog inputs and a larger space for your sketch it is the recommended board for 3D printers and robotics projects.|
+|2|IR sensor|An infrared sensor is an electronic device, that emits in order to sense some aspects of the surroundings. An IR sensor can measure the heat of an object as well as detects the motion.|
+|3|Servo motor|Servo motors are not actually a specific class of motor but are a combination of specific parts, which happen to include a DC or AC motor, and are suitable for use in a closed-loop control system. |
+|4|Stepper motor|Motors with a special arrangement of coils that allows you to turn a fraction of a degree by sending a pulses to the motor.|
+|5|Stepper motor driver|to drive high current loads using digital logic circuits like arduino|
+
+
  
 
 
