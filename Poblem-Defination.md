@@ -75,8 +75,11 @@ The cost of it should not exceed 4000.The weight should be less than 3kg so that
 1. The robot should be able to rotate 360*
 1. Battery backup required.
 1. The robot should be detachable with its instrument. 
+
  _Problem defination version1.3_
 
+Design a robot which plays guitar for upcoming event to entertain audience which is  remote controlled, affordable.
+The cost of it should not exceed 4000.The weight should be less than 3kg so that it can be moved from one place to another. The robot must be completed within 3 months and also size must not be more than 20*10 inches.Some extra features included are battery backup, a display screen. The robot rotates in 360 degree as well as detachable from its components.      
 
 
  
