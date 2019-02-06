@@ -12,7 +12,9 @@
 |Do you require any indication while shifting from one tune to the other?|Yes|F|
 |Do you want it to be remote controlled??|Yes|O|
 |Do you want the robot to be fixed or removable with instrument|Removable|O|
-|||||
+|Do you need robot to rotate in any direction?|Yes|F|
+||||
+
 
 ## Obtain the information through basic survey and customer interaction and arrive at requirements
 |Sl. no.|Observations and from literature survey| Requirements |
@@ -67,9 +69,9 @@ Design a robot which plays guitar for upcoming event to entertain audience which
 The cost of it should not exceed 4000.The weight should be less than 3kg so that it can be moved from one place to another. The robot must be completed within 3 months and also size must not be more than 20*10 inches.   
 
 ### Establish Functions
-1. 
-1. 
-1.
+1. Indication while shifting from one tune to the other
+1. Display screen attached to the robot
+1. The robot should be able to rotate 360*
 
 _Problem defination version1.3_
 
