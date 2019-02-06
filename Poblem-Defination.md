@@ -13,7 +13,7 @@
 |Do you want it to be remote controlled??|Yes|O|
 |Do you want the robot to be fixed or removable with instrument|Removable|O|
 |Do you need robot to rotate in any direction?|Yes|F|
-||||
+|Do you need any battery backup for the robot|Yes|F|
 
 
 ## Obtain the information through basic survey and customer interaction and arrive at requirements
@@ -61,7 +61,8 @@ Design a robot which plays guitar for upcoming event to entertain audience which
 1. Cost of robot should not exceed 4000
 1. The robot should play minimum of 3 minutes
 1. The weight should not exceed 3kg
-1. 
+1. The project should be completed within 3 months
+1. The size of the robot should be small (20*10inches)
 
 _Problem definition version1.2_
  
@@ -72,6 +73,7 @@ The cost of it should not exceed 4000.The weight should be less than 3kg so that
 1. Indication while shifting from one tune to the other
 1. Display screen attached to the robot
 1. The robot should be able to rotate 360*
+1. Battery backup required 
 
 _Problem defination version1.3_
 
