@@ -94,4 +94,12 @@ Local market places :
 
 ## 8.Calculate cost estimated for the estimated solution.
  The estimated solution for the existing solution is 4000. 
+
+## References:
+1. https://www.instructables.com/id/How-to-Make-a-Makeblock-Music-Robot-with-the-Music/
+1. https://www.instructables.com/id/Arduino-Plays-Piano-Tiles/
+1. https://www.youtube.com/watch?v=DBqdnujBSpI
+1. https://www.youtube.com/watch?v=jC2VB-5EnUs
+1. https://www.mistic.ece.uvic.ca/publications/2005_icmc_robot.pdf
+1. https://www.shimonrobot.com/
  
