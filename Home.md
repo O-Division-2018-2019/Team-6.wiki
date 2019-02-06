@@ -7,9 +7,8 @@ A robotical music instrument is a sound-making device that automatically creates
 1.  https://youtu.be/bAdqazixuRY
 ![](https://i.ytimg.com/vi/bAdqazixuRY/maxresdefault.jpg)
 
-Here, the robot uses 2 separate arms to play drum or guitar. The    
+Here, the robot uses 2 separate arms to play drum and guitar. It uses many circuits based on IC and some microprocessor.    
 
- 
 
 
 2. https://youtu.be/0DBnGYMPaf4
@@ -22,6 +21,8 @@ In this video he uses the stepper motor and an Ardiuno which makes a tune of sup
 3. https://youtu.be/xkrGyFWPb5o
 
  ![](https://i.ytimg.com/vi/xkrGyFWPb5o/hqdefault.jpg)
+
+The machines(Arduino) are embedded in the guitar itself so on instruction it starts the playing the music.
 
 
 ## 2.What are the existing solutions 
