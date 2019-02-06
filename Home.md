@@ -5,6 +5,7 @@ A robotical music instrument is a sound-making device that automatically creates
 ## 1.Learnings
 ### Youtube videos
 1. https://youtu.be/bAdqazixuRY
+![](https://i.ytimg.com/vi/bAdqazixuRY/maxresdefault.jpg)
 
 
 
@@ -13,6 +14,7 @@ A robotical music instrument is a sound-making device that automatically creates
 The stage debut of Shimon, the robotic marimba player. Also, the world first human-robot rendition of Duke Jordan's "Jordu", for human piano and robot marimba.
 
 ## 2.What are the existing solutions 
+![](https://i.ytimg.com/vi/jtC_CNPiGe8/maxresdefault.jpg)
 Shimon is a robotic musician, built to explore and research robotic musical improvisation in human-robot joint ensembles.
 
 
