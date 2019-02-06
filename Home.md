@@ -14,3 +14,16 @@ The stage debut of Shimon, the robotic marimba player. Also, the world first hum
 
 ## 2.What are the existing solutions 
 Shimon is a robotic musician, built to explore and research robotic musical improvisation in human-robot joint ensembles.
+
+
+## 1. Observe in local market, online market, and various labs of the college and in and around your locality to find out relevant hints and ideas which can be helpful for your project. List out at least 5 such observations, for each observation give a brief description with images.
+Local market places :
+1. Eleckzone : Near KLE Technological University, Vidyanagar, Hubli.
+1. Tweaklabs : Over exploration lab, KLE Technological University campus, Hubli
+1. Sunil electronics : Durgadbail
+ Online market places:
+ 1. Amazon India
+ 1. Flipkart
+ 1. Robokart
+ 1. https://www.amazon.in/Enterprises-Musical-Robot-Lighting-Multi/dp/B074CK2NKX
+ 
