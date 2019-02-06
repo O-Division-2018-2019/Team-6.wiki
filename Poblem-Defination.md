@@ -1,5 +1,5 @@
 # Problem Definition
-|questions|Answers|O/C/F|
+|Questions|Answers|O/C/F|
 |---------|-------|-----|
 |Do you need a robot musician for a specified instrument|Yes Guitar or drumpad|O|
 |What is the size do you prefer it to be|20*10inches|F|
@@ -62,7 +62,7 @@ Design a robot which plays guitar for upcoming event to entertain audience which
 _Problem definition version1.2_
  
 Design a robot which plays guitar for upcoming event to entertain audience which is  remote controlled, affordable.
-The cost of it should not be more than  
+The cost of it should not exceed 4000.The weight should be less than 3kg so that it can be moved from one place to another. The robot must be completed within 3 months and also size must not be more than 20*10 inches.   
 
 ### Establish Functions
 1. 
