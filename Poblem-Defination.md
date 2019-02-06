@@ -52,7 +52,7 @@ Rank the objectives in order of decreasing value of importance and the list is
 1. Size and weight
 
 Based on the information gathered through interaction with client, initial survey and completing phase 
-### 1.1 the problem definition is formulated as follows
+### 1.1 The problem definition is formulated as follows
 _Problem definition version 1.1_ 
    
 Design a robot which plays guitar for upcoming event to entertain audience which is  remote controlled, affordable and should suit the size of the instrument.
