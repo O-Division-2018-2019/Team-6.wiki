@@ -7,7 +7,7 @@ A robotical music instrument is a sound-making device that automatically creates
 1.  https://youtu.be/bAdqazixuRY
 ![](https://i.ytimg.com/vi/bAdqazixuRY/maxresdefault.jpg)
 
-
+Here, the robot uses 2 separate arms to play drum or guitar. The    
 
  
 
