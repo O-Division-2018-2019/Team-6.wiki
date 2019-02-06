@@ -76,7 +76,7 @@ Servo motors are not actually a specific class of motor but are a combination of
  
 
 
-## 7. Observe in local market, online market, and various labs of the college and in and around your locality to find out relevant hints and ideas which can be helpful for your project. List out at least 5 such observations, for each observation give a brief description with images.
+## 6. Observe in local market, online market, and various labs of the college and in and around your locality to find out relevant hints and ideas which can be helpful for your project. List out at least 5 such observations, for each observation give a brief description with images.
 Local market places :
 1. Eleckzone : Near KLE Technological University, Vidyanagar, Hubli.
 1. Tweaklabs : Over exploration lab, KLE Technological University campus, Hubli
@@ -92,7 +92,7 @@ Local market places :
 
 
 
-## 8.Calculate cost estimated for the estimated solution.
+## 7.Calculate cost estimated for the estimated solution.
  The estimated solution for the existing solution is 4000. 
 
 ## References:
