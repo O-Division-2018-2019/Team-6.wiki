@@ -32,7 +32,7 @@
 |2|Robot should be affordable and safe|
 |3|Robot should be compact|
 |4|Robot should be remote controlled|
-|5|The robot should be detachable from the instrument|
+|5||
 ## 1.2 Prioritize the identified design objectives
  
  Priority among various objectives is set through technique called Pair-wise Comparison chart(PCC)
@@ -73,8 +73,8 @@ The cost of it should not exceed 4000.The weight should be less than 3kg so that
 1. Indication while shifting from one tune to the other
 1. Display screen attached to the robot
 1. The robot should be able to rotate 360*
-1. Battery backup required 
-
+1. Battery backup required.
+1. The robot should be detachable with its instrument. 
 _Problem defination version1.3_
 
 
