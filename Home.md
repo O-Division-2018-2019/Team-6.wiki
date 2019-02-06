@@ -38,6 +38,18 @@ Shimon, the robotic marimba player, can listen to, understand, collaborate with,
 
 There are robots specialized to play pianos at hotels and recreational centers. Robotic pianos include pianos played by robots and also automated pianos.A German scientist devised a method to press the keys by positioning electromagnets close to the piano and and making them come down by themselves and produce sound.Later the developers started using motors to tune the keys and set them to desired frequencies. This can be played by human performer in semi-automatic mode. Another way to play them is the humanoid technique in which engineers model the entire human body in performing an instrument. 
 
+## 3.Have you gone through DIY projects?
+### 1. Makeblock 
+![](https://cdn.instructables.com/F46/0HS9/HNE3XR81/F460HS9HNE3XR81.LARGE.jpg)
+
+Makeblock is an aluminum extrusion based construction system that provides an integrated solution for aspects of mechanics, electronics and software design. With Makeblock you can make professional robots, toy machines or even art-ware. It's super easy-to-use and helps bring your creations to life. The Music Robot was built with the timing belt, sliding rail, step motor, electromagnet, motor driver and an Arduino Uno. And even you can build a play the piano robot with Makeblock by yourself.
+
+### 2.Knex Piano-Playing Robot
+ https://youtu.be/TXPF31Q4KRw
+![](https://cdn.instructables.com/FXZ/82JT/G825I6HL/FXZ82JTG825I6HL.LARGE.jpg?auto=webp&width=933)
+ 
+ This is a "robot" that is built out of knex, it's designed to play the piano. This version can play up to a 16 note sequence in a 12 note range.Build two of these, a right one and a left one. They're exactly the same except for the two yellow rods on the right side of the left module. You need to build 12 of these. The double construction, is essential. It gives the fingers the necessary strength and stability they need to function properly. 
+
 ## 4.What all components & sub-components do you feel are needed for your project? List out each component with details you have found out (details can include working principle, constructions, interaction aspects).
 |Sl.no|Components/parts used|Mechanism /principle identified|
 |-----|---------------------|-------------------------------|
