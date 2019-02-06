@@ -75,7 +75,8 @@ The cost of it should not exceed 4000.The weight should be less than 3kg so that
 1. The robot should be able to rotate 360*
 1. Battery backup required.
 1. The robot should be detachable with its instrument. 
-_Problem defination version1.3_
+ _Problem defination version1.3_
+
 
 
  
