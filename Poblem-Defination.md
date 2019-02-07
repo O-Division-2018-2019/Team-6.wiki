@@ -10,11 +10,12 @@
 |Do you require any indication while shifting from one tune to the other?|Yes|F|
 |Which functions do you want to be remote controlled?|Yes|F|
 |Should the robot be fixed to the guitar?|No,it should be detachable|O|
-|What must be the maximum weight of the robot|2kg|C|
-|Where do you want to use it|outdoor|O|
-|What type of guitar should the bot play|Acoustic guitar|O|
+|What must be the maximum weight of the robot?|2kg|C|
+|Where do you want to use it?|outdoor|O|
+|What type of guitar should the bot play?|Acoustic guitar|O|
 |On which type of strings should it play?|Nylon and Steel strings|C|
-|Types of beats to be placed|As selected by the user|F|
+|How many types of beats to be played|As selected by the user|F|
+|Do you need an welcome note?|Yes|F|
 
 ## Obtain the information through basic survey and customer interaction and arrive at requirements
 |Sl. no.|Observations and from literature survey| Requirements |
@@ -75,8 +76,10 @@ Design a robot which plays guitar for upcoming event to entertain audience which
 ### Establish Functions
 1. Indication while shifting from one music to the other.
 1. Display screen attached to the robot.
+1. A welcome note .
 1. Beats must be played as instructed by the user.
 1. Robot should be remote controlled.
+
 
 
  _Problem definition version 1.3_
