@@ -6,13 +6,13 @@
 |How long do you want the robot to play music?|Minimum 3 to 7 minutes|C| 
 |What is your budget?|4000|C|
 |Do you want the robot to display the music played?|Yes|F|
-|For what age group do you want this robot?|Above 16|O|
+|For what age group do you want this robot?|Above 16|C|
 |Do you require any indication while shifting from one tune to the other?|Yes|F|
 |Which functions do you want to be remote controlled?|Yes|F|
 |Should the robot be fixed to the guitar?|No,it should be detachable|O|
 |Do you need robot to rotate in any direction?|Yes|F|
-|Do you need any battery backup for the robot?|Yes|F|
 |
+
 
 ## Obtain the information through basic survey and customer interaction and arrive at requirements
 |Sl. no.|Observations and from literature survey| Requirements |
@@ -31,15 +31,15 @@
 |3|Robot should be compact|
 |4|Robot should be remote controlled|
 |5|The robot should be detachable with its instrument| 
-
+|
 ## 1.2 Prioritise the identified design objectives 
  
  Priority among various objectives is set through technique called Pair-wise Comparison chart(PCC)
 
-|Objectives|safety|Budget|performance|size and weight|score|
+|Objectives|safety|range|performance||score|
 |----------|----|------|-----------|---------------|-----|
 |Safety|***|1|0|1|2|
-|Budget|0|***|0|1|1|
+|range|0|***|0|1|1|
 |performance|1|1|***|1|3|
 |size and weight|0|0|0|****|0|
 
