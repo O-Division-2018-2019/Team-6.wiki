@@ -35,18 +35,18 @@
  
  Priority among various objectives is set through technique called Pair-wise Comparison chart(PCC)
 
-|Objectives|safety|range|performance||score|
+|Objectives|safety|compact|performance||score|
 |----------|----|------|-----------|---------------|-----|
 |Safety|***|1|0|1|2|
-||0|***|0|1|1|
+|compact|0|***|0|1|1|
 |performance|1|1|***|1|3|
-||0|0|0|****|0|
+|detachable|0|0|0|****|0|
 
 Rank the objectives in order of decreasing value of importance and the list is
 1. Performance
 1. Safety
-1. Budget
-1. Size and weight
+1. compact
+1. 
 
 Based on the information gathered through interaction with client, initial survey and completing phase 
 ### 1.1 The problem definition is formulated as follows
