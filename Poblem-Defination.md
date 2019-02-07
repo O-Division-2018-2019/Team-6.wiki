@@ -23,7 +23,7 @@
 |2|Based on client's need price should not exceed 4000|Prepare robot within 4000|
 |3|According to client robot should perform minimum for 3 minutes|Robot should function for 4-7 minutes|
 |4|Based on clients need robot should be easily shifted from one place to another|Robot weight must not exceed 3 kg|
-|5||
+
 ## 1.1 Identify client's objectives
 ### Step 1: Prepare a list of design objectives
 |Sl. no.| Objectives | 
