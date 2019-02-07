@@ -18,7 +18,7 @@
 ## Obtain the information through basic survey and customer interaction and arrive at requirements
 |Sl. no.|Observations and from literature survey| Requirements |
 |-------|---------------------------------------|--------------|
-|1|Based on client's need robot should perform different instruments|Robot should play Guitar or Drumpad|
+|1|Based on client's need robot should perform different instruments|Robot should play Guitar|
 |2|Based on client's need price should not exceed 4000|Prepare robot within 4000|
 |3|According to client robot should perform minimum for 3 minutes|Robot should function for 3-7 minutes|
 |4|Based on clients need robot should be easily shifted from one place to another|Robot weight must not exceed 2 kg|
@@ -69,8 +69,7 @@ Design a robot which plays guitar for an upcoming event to entertain audience wh
 
 _Problem definition version 1.2_
  
-Design a robot which plays guitar for upcoming event to entertain audience which is compact in size and detachable from guitar.The cost of it should not exceed 4000.The weight should be less than 2kg.It should play music of atleast 3 minutes.
-It should be operated by people above the age group of 17.And the robot can play on 2 types of strings 
+Design a robot which plays guitar for upcoming event to entertain audience which is compact in size and detachable from guitar.The cost of it should not exceed 4000.The weight should be less than 2kg. It should play music of atleast 3 minutes. It should be operated by people above the age group of 17. And the robot can play on 2 types of strings 
 
 ### Establish Functions
 1. Indication while shifting from one tune to the other.
@@ -81,8 +80,5 @@ It should be operated by people above the age group of 17.And the robot can play
 
  _Problem definition version 1.3_
 
-Design a robot which plays guitar for upcoming event to entertain audience which is  remote controlled, affordable.
-The cost of it should not exceed 4000.The weight should be less than 3kg so that it can be moved from one place to another. The robot must be completed within 3 months and also size must not be more than 20*10 inches.Some extra features include a display screen.      
-
-
+Design a robot which plays guitar for upcoming event to entertain audience which is compact in size and detachable from guitar.The cost of it should not exceed 4000.The weight should be less than 2kg.It should play music of at least 3 minutes. It should be operated by people above the age group of 17.And the robot can play on 2 types of strings. 
  
