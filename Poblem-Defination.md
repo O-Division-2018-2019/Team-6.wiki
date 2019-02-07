@@ -28,11 +28,11 @@
 ### Step 1: Prepare a list of design objectives
 |Sl. no.| Objectives | 
 |-------|------------|
-|1|Robot should play Guitar|
+|1|Robot should play Guitar or Drum pad|
 |2|Robot should be affordable and safe|
 |3|Robot should be compact|
 |4|Robot should be remote controlled|
-|5|Robot should be of the size of instrument|
+|5|Robot should suit the size of instrument|
 
 ## 1.2 Prioritise the identified design objectives 
  
