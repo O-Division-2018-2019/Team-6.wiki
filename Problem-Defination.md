@@ -59,7 +59,7 @@ Based on the information gathered through interaction with client, initial surve
 ### 1.1 The problem definition is formulated as follows
 _Problem definition version 1.1_ 
    
-Design a robot which plays guitar for an upcoming event to entertain audience which is compact and detachable from instrument .
+Design a robot which plays Acoustic guitar for an upcoming event to entertain audience which is compact and detachable from instrument .
 
 
 ### 1.3 _Identify constraints_
@@ -71,7 +71,7 @@ Design a robot which plays guitar for an upcoming event to entertain audience wh
 
 _Problem definition version 1.2_
  
-Design a robot which plays guitar for upcoming event to entertain audience which is compact in size and detachable from guitar.The cost of it should not exceed 4000.The weight should be less than 2kg. It should play music of atleast 3 minutes. It should be operated by people above the age group of 17. And the robot can play on 2 types of strings 
+Design a robot which plays Acoustic guitar for upcoming event to entertain audience which is compact in size and detachable from guitar.The cost of it should not exceed 4000.The weight should be less than 2kg. It should play music of atleast 3 minutes. It should be operated by people above the age group of 17. And the robot can play on 2 types of strings 
 
 ### Establish Functions
 1. Indication while shifting from one music to the other.
@@ -84,5 +84,5 @@ Design a robot which plays guitar for upcoming event to entertain audience which
 
  _Problem definition version 1.3_
 
-Design a robot which plays guitar for upcoming event to entertain audience which is compact in size and detachable from guitar.The cost of it should not exceed 4000.The weight should be less than 2kg.It should play music of at least 3 minutes. It should be operated by people above the age group of 17.And the robot can play on 2 types of strings. The robot has a feature where in it greets the audience. Different beats will played as instructed by user. A display screen will be attached as an extra feature to the bot. An indication will be provided when music shifts. The volume and some other things will be remote controlled.                         
+Design a robot which plays Acoustic guitar for upcoming event to entertain audience which is compact in size and detachable from guitar.The cost of it should not exceed 4000.The weight should be less than 2kg.It should play music of at least 3 minutes. It should be operated by people above the age group of 17.And the robot can play on 2 types of strings. The robot has a feature where in it greets the audience. Different beats will played as instructed by user. A display screen will be attached as an extra feature to the bot. An indication will be provided when music shifts. The volume and some other things will be remote controlled.                         
  
