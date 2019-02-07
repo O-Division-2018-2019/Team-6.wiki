@@ -11,7 +11,7 @@
 |Which functions do you want to be remote controlled?|Yes|F|
 |Should the robot be fixed to the guitar?|No,it should be detachable|O|
 |Do you need robot to rotate in any direction?|Yes|F|
-
+|what must be the minimum weight of the robot|3kg|C|
 
 ## Obtain the information through basic survey and customer interaction and arrive at requirements
 |Sl. no.|Observations and from literature survey| Requirements |
@@ -30,7 +30,7 @@
 |3|Robot should be compact|
 |4||
 |5|The robot should be detachable with its instrument| 
-|
+
 ## 1.2 Prioritise the identified design objectives 
  
  Priority among various objectives is set through technique called Pair-wise Comparison chart(PCC)
@@ -52,7 +52,7 @@ Based on the information gathered through interaction with client, initial surve
 ### 1.1 The problem definition is formulated as follows
 _Problem definition version 1.1_ 
    
-Design a robot which plays guitar for upcoming event to entertain audience which is  remote controlled, affordable and should suit the size of the instrument.
+Design a robot which plays guitar for upcoming event to entertain audience which is detachable from instrument .
 
 
 ### 1.3 _Identify constraints_
@@ -60,7 +60,7 @@ Design a robot which plays guitar for upcoming event to entertain audience which
 1. The robot should play minimum of 3 minutes.
 1. The weight should not exceed 3 kg.
 1. The project should be completed within 3 months.
-1. The size of the robot should be small (20*10 inches).
+1. 
 
 _Problem definition version 1.2_
  
