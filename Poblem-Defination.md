@@ -30,29 +30,32 @@
 |3|Robot should be compact|
 |4|Robot should be designed such that it will work properly in outdoor conditions|
 |5|The robot should be detachable with its instrument| 
+|6|The robot should perform precisely as instructed|
 
-## 1.2 Prioritise the identified design objectives 
+## 1.2 Prioritize the identified design objectives 
  
  Priority among various objectives is set through technique called Pair-wise Comparison chart(PCC)
 
-|Objectives|safety|compact|performance|detachable|score|
-|----------|----|------|-----------|---------------|-----|
-|Safety|***|1|0|1|2|
-|compact|0|***|0|1|1|
-|performance|1|1|***|1|3|
-|detachable|0|0|0|****|0|
+|Objectives|safety|compact|performance|detachable|design|score|
+|----------|----|------|-----------|-------------|------|-----|
+|Safety|***|1|0|1|1|3|
+|compact|0|***|0|1|0|1|
+|performance|1|1|***|1|1|4|
+|detachable|0|0|0|***|1|1|
+|design|0|1|0|0|***|1|
 
 Rank the objectives in order of decreasing value of importance and the list is
 1. Performance
 1. Safety
-1. compact
-1. 
+1. Detachable
+1. Design
+1. Compact
 
 Based on the information gathered through interaction with client, initial survey and completing phase 
 ### 1.1 The problem definition is formulated as follows
 _Problem definition version 1.1_ 
    
-Design a robot which plays guitar for upcoming event to entertain audience which is compact and detachable from instrument .
+Design a robot which plays guitar for an upcoming event to entertain audience which is compact and detachable from instrument .
 
 
 ### 1.3 _Identify constraints_
