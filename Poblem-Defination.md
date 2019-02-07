@@ -13,7 +13,7 @@
 |what must be the maximum weight of the robot|2kg|C|
 |where do you want to use it|outdoor|O|
 |what type of guitar should the bot play|Acoustic guitar|O|
-|On which type of strings should it play?|Nylon and Steel strings|O|
+|On which type of strings should it play?|Nylon and Steel strings|C|
 
 ## Obtain the information through basic survey and customer interaction and arrive at requirements
 |Sl. no.|Observations and from literature survey| Requirements |
@@ -64,12 +64,13 @@ Design a robot which plays guitar for an upcoming event to entertain audience wh
 1. Cost of robot should not exceed 4000.
 1. The robot should play minimum of 3 minutes.
 1. The weight should not exceed 2kg.
-1. It will be operated by people of age 17 or more 
-1. 
+1. It will be operated by people of age 17 or more. 
+1. It should work on 2 types of strings.
 
 _Problem definition version 1.2_
  
-Design a robot which plays guitar for upcoming event to entertain audience which is compact in size and detachable from guitar.The cost of it should not exceed 4000.The weight should be less than 2kg.It should play music of atleast 3 minutes. The robot must be completed within 3 months.   
+Design a robot which plays guitar for upcoming event to entertain audience which is compact in size and detachable from guitar.The cost of it should not exceed 4000.The weight should be less than 2kg.It should play music of atleast 3 minutes.
+It should be operated by people above the age group of 17.And the robot can play on 2 types of strings 
 
 ### Establish Functions
 1. Indication while shifting from one tune to the other.
