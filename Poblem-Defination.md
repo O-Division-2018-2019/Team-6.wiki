@@ -6,7 +6,7 @@
 |How long do you want the robot to play music?|Minimum 3 to 7 minutes|C| 
 |What is your budget?|4000|C|
 |Do you want the robot to display the music played?|Yes|F|
-|For what age group do you want this robot?|Above 16|C|
+|For what age group do you want this robot?|Above 17|C|
 |Do you require any indication while shifting from one tune to the other?|Yes|F|
 |Which functions do you want to be remote controlled?|Yes|F|
 |Should the robot be fixed to the guitar?|No,it should be detachable|O|
@@ -59,7 +59,7 @@ Design a robot which plays guitar for upcoming event to entertain audience which
 1. Cost of robot should not exceed 4000.
 1. The robot should play minimum of 3 minutes.
 1. The weight should not exceed 2kg.
-1. The project should be completed within 3 months.
+1. It will be operated by people of age 17 or more 
 1. 
 
 _Problem definition version 1.2_
