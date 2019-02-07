@@ -11,7 +11,7 @@
 |Which functions do you want to be remote controlled?|Yes|F|
 |Should the robot be fixed to the guitar?|No,it should be detachable|O|
 |Do you need robot to rotate in any direction?|Yes|F|
-|what must be the minimum weight of the robot|3kg|C|
+|what must be the minimum weight of the robot|2kg|C|
 
 ## Obtain the information through basic survey and customer interaction and arrive at requirements
 |Sl. no.|Observations and from literature survey| Requirements |
@@ -52,20 +52,19 @@ Based on the information gathered through interaction with client, initial surve
 ### 1.1 The problem definition is formulated as follows
 _Problem definition version 1.1_ 
    
-Design a robot which plays guitar for upcoming event to entertain audience which is detachable from instrument .
+Design a robot which plays guitar for upcoming event to entertain audience which is compact and detachable from instrument .
 
 
 ### 1.3 _Identify constraints_
 1. Cost of robot should not exceed 4000.
 1. The robot should play minimum of 3 minutes.
-1. The weight should not exceed 3 kg.
+1. The weight should not exceed 2kg.
 1. The project should be completed within 3 months.
 1. 
 
 _Problem definition version 1.2_
  
-Design a robot which plays guitar for upcoming event to entertain audience which is  remote controlled, affordable.
-The cost of it should not exceed 4000.The weight should be less than 3kg so that it can be moved from one place to another. The robot must be completed within 3 months and also size must not be more than 20*10 inches.   
+Design a robot which plays guitar for upcoming event to entertain audience which is compact in size and detachable from guitar.The cost of it should not exceed 4000.The weight should be less than 2kg.It should play music of atleast 3 minutes. The robot must be completed within 3 months.   
 
 ### Establish Functions
 1. Indication while shifting from one tune to the other.
