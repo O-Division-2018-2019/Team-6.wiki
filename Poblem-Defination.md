@@ -10,8 +10,8 @@
 |Do you require any indication while shifting from one tune to the other?|Yes|F|
 |Which functions do you want to be remote controlled?|Yes|F|
 |Should the robot be fixed to the guitar?|No,it should be detachable|O|
-|Do you need robot to rotate in any direction?|Yes|F|
 |what must be the minimum weight of the robot|2kg|C|
+|where do you want to use it|outdoor|O|
 
 ## Obtain the information through basic survey and customer interaction and arrive at requirements
 |Sl. no.|Observations and from literature survey| Requirements |
@@ -28,7 +28,7 @@
 |1|Robot should play Guitar|
 |2|Robot should be safe|
 |3|Robot should be compact|
-|4||
+|4|Robot should be designed such that it will work properly in outdoor conditions|
 |5|The robot should be detachable with its instrument| 
 
 ## 1.2 Prioritise the identified design objectives 
@@ -69,14 +69,14 @@ Design a robot which plays guitar for upcoming event to entertain audience which
 ### Establish Functions
 1. Indication while shifting from one tune to the other.
 1. Display screen attached to the robot.
-1. The robot should be able to rotate.
+1. 
 1. Robot should be remote controlled.
 
 
  _Problem definition version 1.3_
 
 Design a robot which plays guitar for upcoming event to entertain audience which is  remote controlled, affordable.
-The cost of it should not exceed 4000.The weight should be less than 3kg so that it can be moved from one place to another. The robot must be completed within 3 months and also size must not be more than 20*10 inches.Some extra features included are battery backup, a display screen. The robot rotates as well as detachable from its components.      
+The cost of it should not exceed 4000.The weight should be less than 3kg so that it can be moved from one place to another. The robot must be completed within 3 months and also size must not be more than 20*10 inches.Some extra features include a display screen.      
 
 
  
