@@ -11,7 +11,6 @@
 |Which functions do you want to be remote controlled?|Yes|F|
 |Should the robot be fixed to the guitar?|No,it should be detachable|O|
 |Do you need robot to rotate in any direction?|Yes|F|
-|
 
 
 ## Obtain the information through basic survey and customer interaction and arrive at requirements
@@ -29,7 +28,7 @@
 |1|Robot should play Guitar|
 |2|Robot should be safe|
 |3|Robot should be compact|
-|4|Robot should be remote controlled|
+|4||
 |5|The robot should be detachable with its instrument| 
 |
 ## 1.2 Prioritise the identified design objectives 
@@ -39,9 +38,9 @@
 |Objectives|safety|range|performance||score|
 |----------|----|------|-----------|---------------|-----|
 |Safety|***|1|0|1|2|
-|range|0|***|0|1|1|
+||0|***|0|1|1|
 |performance|1|1|***|1|3|
-|size and weight|0|0|0|****|0|
+||0|0|0|****|0|
 
 Rank the objectives in order of decreasing value of importance and the list is
 1. Performance
@@ -72,7 +71,7 @@ The cost of it should not exceed 4000.The weight should be less than 3kg so that
 1. Indication while shifting from one tune to the other.
 1. Display screen attached to the robot.
 1. The robot should be able to rotate.
-1. Battery backup required.
+1. Robot should be remote controlled.
 
 
  _Problem definition version 1.3_
