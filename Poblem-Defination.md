@@ -14,6 +14,7 @@
 |Where do you want to use it|outdoor|O|
 |What type of guitar should the bot play|Acoustic guitar|O|
 |On which type of strings should it play?|Nylon and Steel strings|C|
+|Types of beats to be placed|As selected by the user|F|
 
 ## Obtain the information through basic survey and customer interaction and arrive at requirements
 |Sl. no.|Observations and from literature survey| Requirements |
@@ -74,12 +75,11 @@ Design a robot which plays guitar for upcoming event to entertain audience which
 ### Establish Functions
 1. Indication while shifting from one music to the other.
 1. Display screen attached to the robot.
-1. 
+1. Beats must be played as instructed by the user.
 1. Robot should be remote controlled.
 
 
  _Problem definition version 1.3_
 
-Design a robot which plays guitar for upcoming event to entertain audience which is compact in size and detachable from guitar.The cost of it should not exceed 4000.The weight should be less than 2kg.It should play music of at least 3 minutes. It should be operated by people above the age group of 17.And the robot can play on 2 types of strings. A display 
-screen will be attached as an extra feature to the bot. An indication will be provided when music shifts. The volume and some other things will be remote controlled.                          
+Design a robot which plays guitar for upcoming event to entertain audience which is compact in size and detachable from guitar.The cost of it should not exceed 4000.The weight should be less than 2kg.It should play music of at least 3 minutes. It should be operated by people above the age group of 17.And the robot can play on 2 types of strings. Different beats will played as instructed by user. A display screen will be attached as an extra feature to the bot. An indication will be provided when music shifts. The volume and some other things will be remote controlled.                         
  
