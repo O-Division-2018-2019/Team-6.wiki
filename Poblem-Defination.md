@@ -13,7 +13,7 @@
 |what must be the maximum weight of the robot|2kg|C|
 |where do you want to use it|outdoor|O|
 |what type of guitar should the bot play|Acoustic guitar|O|
-|On which type of strings should it play(nylon or steel)|Steel strings|O|
+|On which type of strings should it play?|Nylon and Steel strings|O|
 
 ## Obtain the information through basic survey and customer interaction and arrive at requirements
 |Sl. no.|Observations and from literature survey| Requirements |
