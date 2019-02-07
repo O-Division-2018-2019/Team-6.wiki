@@ -47,7 +47,10 @@ This is a "robot" that is built out of knex, it's designed to play the piano. Th
 
 
 
+## Makeblock Music Robot 
+![](https://cdn.instructables.com/F46/0HS9/HNE3XR81/F460HS9HNE3XR81.LARGE.jpg?auto=webp)
 
+Makeblock is an aluminum extrusion based construction system that provides an integrated solution for aspects of mechanics, electronics and software design. With Makeblock you can make professional robots, toy machines or even art-ware. It's super easy-to-use and helps bring your creations to life.The Music Robot was built with the timing belt, sliding rail, step motor, electromagnet, motor driver and an Arduino Uno. And even you can build a play the piano robot with Makeblock by yourself.
 
 ## 4.What all components & sub-components do you feel are needed for your project? List out each component with details you have found out (details can include working principle, constructions, interaction aspects).
  1. Arduino Mego +cable
