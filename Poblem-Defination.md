@@ -1,20 +1,18 @@
 # Problem Definition
 |Questions|Answers|O/C/F|
 |---------|-------|-----|
-|Do you need a robot musician for a specified instrument?|Yes Guitar or drum pad|O|
-|What size do you prefer it to be?|20*10 inches|C|
+|Which instrument you want the robot to work with?|Guitar |O|
+|What size do you prefer it to be?|Compact|O|
 |How long do you want the robot to play music?|Minimum 3 to 7 minutes|C| 
 |What is your budget?|4000|C|
-|Do you want a display screen for music played?|Yes|F|
-|what should be the weight of the machine?|not more than 3 kg|C|
+|Do you want the robot to display the music played?|Yes|F|
 |For what age group do you want this robot?|Above 16|O|
-|What is the Time constraints for our project?|3 months|C|
 |Do you require any indication while shifting from one tune to the other?|Yes|F|
-|Do you want it to be remote controlled??|Yes|O|
-|Do you want the robot to be detachable from the instrument?|Yes|F|
+|Which functions do you want to be remote controlled?|Yes|F|
+|Should the robot be fixed to the guitar?|No,it should be detachable|O|
 |Do you need robot to rotate in any direction?|Yes|F|
 |Do you need any battery backup for the robot?|Yes|F|
-|What is the size of instrument for which you want the robot to be made?|Small|O|
+|
 
 ## Obtain the information through basic survey and customer interaction and arrive at requirements
 |Sl. no.|Observations and from literature survey| Requirements |
@@ -28,11 +26,11 @@
 ### Step 1: Prepare a list of design objectives
 |Sl. no.| Objectives | 
 |-------|------------|
-|1|Robot should play Guitar or Drum pad|
-|2|Robot should be affordable and safe|
+|1|Robot should play Guitar|
+|2|Robot should be safe|
 |3|Robot should be compact|
 |4|Robot should be remote controlled|
-|5|Robot should suit the size of instrument|
+|5|The robot should be detachable with its instrument| 
 
 ## 1.2 Prioritise the identified design objectives 
  
@@ -75,12 +73,12 @@ The cost of it should not exceed 4000.The weight should be less than 3kg so that
 1. Display screen attached to the robot.
 1. The robot should be able to rotate.
 1. Battery backup required.
-1. The robot should be detachable with its instrument. 
+
 
  _Problem definition version 1.3_
 
 Design a robot which plays guitar for upcoming event to entertain audience which is  remote controlled, affordable.
-The cost of it should not exceed 4000.The weight should be less than 3kg so that it can be moved from one place to another. The robot must be completed within 3 months and also size must not be more than 20*10 inches.Some extra features included are battery backup, a display screen. The robot rotates in 360 degree as well as detachable from its components.      
+The cost of it should not exceed 4000.The weight should be less than 3kg so that it can be moved from one place to another. The robot must be completed within 3 months and also size must not be more than 20*10 inches.Some extra features included are battery backup, a display screen. The robot rotates as well as detachable from its components.      
 
 
  
