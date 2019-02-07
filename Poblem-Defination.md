@@ -35,7 +35,7 @@
  
  Priority among various objectives is set through technique called Pair-wise Comparison chart(PCC)
 
-|Objectives|safety|compact|performance||score|
+|Objectives|safety|compact|performance|detachable|score|
 |----------|----|------|-----------|---------------|-----|
 |Safety|***|1|0|1|2|
 |compact|0|***|0|1|1|
