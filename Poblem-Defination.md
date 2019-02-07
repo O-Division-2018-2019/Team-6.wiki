@@ -72,7 +72,7 @@ _Problem definition version 1.2_
 Design a robot which plays guitar for upcoming event to entertain audience which is compact in size and detachable from guitar.The cost of it should not exceed 4000.The weight should be less than 2kg. It should play music of atleast 3 minutes. It should be operated by people above the age group of 17. And the robot can play on 2 types of strings 
 
 ### Establish Functions
-1. Indication while shifting from one tune to the other.
+1. Indication while shifting from one music to the other.
 1. Display screen attached to the robot.
 1. 
 1. Robot should be remote controlled.
@@ -80,5 +80,6 @@ Design a robot which plays guitar for upcoming event to entertain audience which
 
  _Problem definition version 1.3_
 
-Design a robot which plays guitar for upcoming event to entertain audience which is compact in size and detachable from guitar.The cost of it should not exceed 4000.The weight should be less than 2kg.It should play music of at least 3 minutes. It should be operated by people above the age group of 17.And the robot can play on 2 types of strings. 
+Design a robot which plays guitar for upcoming event to entertain audience which is compact in size and detachable from guitar.The cost of it should not exceed 4000.The weight should be less than 2kg.It should play music of at least 3 minutes. It should be operated by people above the age group of 17.And the robot can play on 2 types of strings. A display 
+screen will be attached as an extra feature to the bot. An indication will be provided when music shifts.                           
  
