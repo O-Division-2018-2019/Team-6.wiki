@@ -3,7 +3,7 @@
 |---------|-------|-----|
 |Which instrument you want the robot to work with?|Guitar |O|
 |What size do you prefer it to be?|Compact|O|
-|How long do you want the robot to play music?|Minimum 3 to 7 minutes|C| 
+|How long do you want the robot to play single tune?|Minimum 3 to 7 minutes|C| 
 |What is your budget?|4000|C|
 |Do you want the robot to display the music played?|Yes|F|
 |For what age group do you want this robot?|Above 17|C|
@@ -20,7 +20,7 @@
 ## Obtain the information through basic survey and customer interaction and arrive at requirements
 |Sl. no.|Observations and from literature survey| Requirements |
 |-------|---------------------------------------|--------------|
-|1|Based on client's need robot should perform different instruments|Robot should play Guitar|
+|1|Based on client's need robot should perform on specified instruments|Robot should play Guitar|
 |2|Based on client's need price should not exceed 4000|Prepare robot within 4000|
 |3|According to client robot should perform minimum for 3 minutes|Robot should function for 3-7 minutes|
 |4|Based on clients need robot should be easily shifted from one place to another|Robot weight must not exceed 2 kg|
