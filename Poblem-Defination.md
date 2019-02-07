@@ -63,7 +63,7 @@ Design a robot which plays guitar for upcoming event to entertain audience which
 1. The robot should play minimum of 3 minutes.
 1. The weight should not exceed 3 kg.
 1. The project should be completed within 3 months.
-1. The size of the robot should be small (20*10 inches)
+1. The size of the robot should be small (20*10 inches).
 
 _Problem definition version 1.2_
  
@@ -71,9 +71,9 @@ Design a robot which plays guitar for upcoming event to entertain audience which
 The cost of it should not exceed 4000.The weight should be less than 3kg so that it can be moved from one place to another. The robot must be completed within 3 months and also size must not be more than 20*10 inches.   
 
 ### Establish Functions
-1. Indication while shifting from one tune to the other
-1. Display screen attached to the robot
-1. The robot should be able to rotate 360*
+1. Indication while shifting from one tune to the other.
+1. Display screen attached to the robot.
+1. The robot should be able to rotate.
 1. Battery backup required.
 1. The robot should be detachable with its instrument. 
 
