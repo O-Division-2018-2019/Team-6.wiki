@@ -10,22 +10,24 @@
 |Do you require any indication while shifting from one tune to the other?|Yes|F|
 |Which functions do you want to be remote controlled?|Yes|F|
 |Should the robot be fixed to the guitar?|No,it should be detachable|O|
-|what must be the minimum weight of the robot|2kg|C|
+|what must be the maximum weight of the robot|2kg|C|
 |where do you want to use it|outdoor|O|
+|what type of guitar should the bot play|Acoustic guitar|O|
+|On which type of strings should it play(nylon or steel)|Steel strings|O|
 
 ## Obtain the information through basic survey and customer interaction and arrive at requirements
 |Sl. no.|Observations and from literature survey| Requirements |
 |-------|---------------------------------------|--------------|
 |1|Based on client's need robot should perform different instruments|Robot should play Guitar or Drumpad|
 |2|Based on client's need price should not exceed 4000|Prepare robot within 4000|
-|3|According to client robot should perform minimum for 3 minutes|Robot should function for 4-7 minutes|
-|4|Based on clients need robot should be easily shifted from one place to another|Robot weight must not exceed 3 kg|
+|3|According to client robot should perform minimum for 3 minutes|Robot should function for 3-7 minutes|
+|4|Based on clients need robot should be easily shifted from one place to another|Robot weight must not exceed 2 kg|
 
 ## 1.1 Identify client's objectives
 ### Step 1: Prepare a list of design objectives
 |Sl. no.| Objectives | 
 |-------|------------|
-|1|Robot should play Guitar|
+|1|Robot should play Acoustic guitar|
 |2|Robot should be safe|
 |3|Robot should be compact|
 |4|Robot should be designed such that it will work properly in outdoor conditions|
