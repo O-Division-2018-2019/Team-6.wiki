@@ -65,6 +65,16 @@
 ![screenshot 47](https://user-images.githubusercontent.com/47130991/52908930-3283c580-32a5-11e9-8e92-d321e36de7ec.png)
 
 
+### Morphological chart
+
+|Function|Mean 1|Mean 2|Mean 3|
+|--------|------|------|------|
+|Power on the robot|switch|voice|touch|
+|Play:WELCOME|Voice|Display||
+|Indicate the song playing|voice|Display||
+|Indicate the end of one music|Beep|Light||
+|Accept the music|Remote control|Touch|Voice|
+
 
 
 
