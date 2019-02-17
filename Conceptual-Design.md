@@ -7,6 +7,7 @@
 |||
 
 ### Black box
+![screenshot 51](https://user-images.githubusercontent.com/47130991/52909009-bbe7c780-32a6-11e9-8bff-a87a1b4cf94f.png)
 
 
 ### List of main functions of the system.
