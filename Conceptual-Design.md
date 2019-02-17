@@ -6,7 +6,9 @@
 |Beats|Music|
 |||
 
-B B.
+### Black box
+
+![screenshot 40](https://user-images.githubusercontent.com/47130991/52907889-d2832400-3290-11e9-9780-542200cb7574.png)
 
 ### List of main functions of the system.
 1. Splash screen
