@@ -56,9 +56,6 @@
 ||Work accordingly|
 
 ### Functional tree
-![screenshot 49](https://user-images.githubusercontent.com/47130991/52908948-8b535e00-32a5-11e9-9ca0-66e4fdbecff2.png)
-
-
 
 
 ### Glass box
