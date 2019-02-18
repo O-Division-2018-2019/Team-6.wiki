@@ -66,10 +66,12 @@
 
 |Function|Mean 1|Mean 2|Mean 3|Mean 4|
 |--------|------|------|------|------|
-|Power on the robot|switch|voice||
-|Play:WELCOME|Voice|Display||
+|Power on the robot|switch|voice|touch||
+|Play:WELCOME|Voice|Display|vibration||
 |Indication|LED|Buzzer|Voice message|Display message|
-|Accept the music|Remote control|Touch|Voice|
+|Accept the music|Remote control|Touch|Bluetooth module|App|
+|Play the music|Rack and pinion|Belt drives|Gear drives|Cam mechanism|
+|Controlling machine|IR module|Bluetooth module|||
 
 
 
