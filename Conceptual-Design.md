@@ -60,7 +60,7 @@
 
 
 ### Glass box
-![screenshot 56](https://user-images.githubusercontent.com/47130991/52949973-d358aa80-33a3-11e9-96ca-fa98edd2283d.png)
+![screenshot 58](https://user-images.githubusercontent.com/47130991/52951359-9bebfd00-33a7-11e9-9c9f-353215a4b3c2.png)
 
 ### Morphological chart
 
@@ -70,7 +70,8 @@
 |Play:WELCOME|Voice|Display|vibration||
 |Indication|LED|Buzzer|Voice message|Display message|
 |Accept the music|Remote control|Touch|Bluetooth module|App|
-|Play the music|Rack and pinion|Belt drives|Gear drives|Cam mechanism|
+|Play the chords|Rack and pinion|Belt drives|Gear driver|Cam mechanism|
+|Play the strings|Gear drives|Crank rocker mechanism|Belt driver||
 |Controlling machine|IR module|Bluetooth module|||
 
 
