@@ -64,12 +64,11 @@
 
 ### Morphological chart
 
-|Function|Mean 1|Mean 2|Mean 3|
-|--------|------|------|------|
-|Power on the robot|switch|voice|touch|
+|Function|Mean 1|Mean 2|Mean 3|Mean 4|
+|--------|------|------|------|------|
+|Power on the robot|switch|voice||
 |Play:WELCOME|Voice|Display||
-|Indicate the song playing|voice|Display||
-|Indicate the end of one music|Beep|Light||
+|Indication|LED|Buzzer|Voice message|Display message|
 |Accept the music|Remote control|Touch|Voice|
 
 
