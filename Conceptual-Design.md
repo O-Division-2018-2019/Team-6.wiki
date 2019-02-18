@@ -60,8 +60,7 @@
 
 
 ### Glass box
-![screenshot 47](https://user-images.githubusercontent.com/47130991/52908930-3283c580-32a5-11e9-8e92-d321e36de7ec.png)
-
+![screenshot 56](https://user-images.githubusercontent.com/47130991/52949973-d358aa80-33a3-11e9-96ca-fa98edd2283d.png)
 
 ### Morphological chart
 
