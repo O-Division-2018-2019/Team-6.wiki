@@ -15,6 +15,32 @@
 |Detachable|5|||||
 |Design|4|||||
 |Compact|4|||||
-|+ score||||||
+|+ score|||||| 
 |- score||||||
 |Total||||||
+
+### Justification of Pugh chart
+|Design idea|Objective|Score|Justification|
+|-----------|---------|-----|-------------|
+||Performance|||
+||Safety|||
+||Detachable|||
+||Design|||
+||Compact|||
+|-----------|---------|-----|-------------|
+||Performance|||
+||Safety|||
+||Detachable|||
+||Design|||
+||Compact|||
+|-----------|---------|-----|-------------|
+||Performance|||
+||Safety|||
+||Detachable|||
+||Design|||
+||Compact|||
+
+### Selected Design
+
+
+
