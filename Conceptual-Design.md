@@ -35,8 +35,8 @@
 3. Indication while shifting from one song to another
 
 |User action|System behaviour|
------------|----------------|
-|Sense the completion of one music|
+|-----------|----------------|
+||Sense the completion of one music|
 ||Start the music|
 
 4. Beats must be played as instructed
