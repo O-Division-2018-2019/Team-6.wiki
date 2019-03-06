@@ -24,21 +24,21 @@ The best concept selected is ** Design Idea 3 **
 ### Justification of Pugh chart
 |Design idea|Objective|Score|Justification|
 |-----------|---------|-----|-------------|
-|1|Performance|0||
-||Safety|0||
-||Detachable|-10||
-||Design|8||
-||Compact|0||
+||Performance|0|The performance of this design is similar and comparable to the design which we have taken as datum|
+||Safety|0|There |
+|1|Detachable|-10|This design has to fixed to the guitar and to remove the machine from the guitar is tough|
+||Design|8| |
+||Compact|0|T|
 |-----------|---------|-----|-------------|
-||Performance|-8||
+||Performance|-8|The performance of this design is low when compared to the design which we have taken as datum|
 ||Safety|6||
-||Detachable|0||
+|2|Detachable|0||
 ||Design|0||
 ||Compact|0||
 |-----------|---------|-----|-------------|
-||Performance|-16||
+||Performance|-16|The performance of this design is similar and comparable to the design which we have taken as datum|
 ||Safety|6||
-||Detachable|5||
+|4|Detachable|5||
 ||Design|-4||
 ||Compact|4||
 
