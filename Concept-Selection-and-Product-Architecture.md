@@ -36,7 +36,7 @@ The best concept selected is ** Design Idea 3 **
 ||Design|0||
 ||Compact|0||
 |-----------|---------|-----|-------------|
-||Performance|-16|The performance of this design is similar and comparable to the design which we have taken as datum|
+||Performance|-16||
 ||Safety|6||
 |4|Detachable|5||
 ||Design|-4||
