@@ -3,7 +3,7 @@
 
 |Sl. no.|Part Name|Material with which part is made of|Description|Quantity|Fabrication| 
 |-------|---------|-----------------------------------|-----------|--------|-----------| 
-|1|Binary Linkages|Plastic|one linkage of 10cm and another 5cm|2|-|
+|1|Binary Linkages|Plastic|One linkage of 10cm and another 5cm|2|-|
 |2|Micro Controller|Arduino Mega|AT2560|1|-|
 |3|Servo Motor SG-90|-|4.8V, 1.8 kg-cm|1|-|
 |4|LCD module|LCD 1602|16 characters * 2 lines, 5V|1|-|
