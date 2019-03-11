@@ -43,7 +43,8 @@ The best concept selected is ** Design Idea 3 **
 ||Compact|4|Components involved are less and all the components used are mounted on single base|
 
 ### Selected Design
-
+## 6.List of subsystems:
+    
 ## 8.System interaction details table(for all the subsystems)
  
   _Interaction details:_
