@@ -44,6 +44,7 @@ The best concept selected is ** Design Idea 3 **
 
 ### Selected Design
 ## 6.List of subsystems:
+    i. U
     
 ## 8.System interaction details table(for all the subsystems)
  
