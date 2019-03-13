@@ -26,7 +26,7 @@
 |2|Resistors|Carbon|1k ohms|22|-|
 |3|Breadboard|-|Solderless board|1|-|
 |4|LCD module|LCD 1602|16 characters * 2 lines, 5V|1|-|
-|5|Servo Motor TS-53|-|4.8V, 3.02 kg-cm|1|-| 
+ 
  
 
 
@@ -50,16 +50,17 @@
 
 |Sl. no.|Part Name|Material with which part is made of|Description|Quantity|Fabrication| 
 |-------|---------|-----------------------------------|-----------|--------|-----------| 
-|1|Housing|Acrylic sheet|high quality and thickness (20cm * 36cm * 5cm)|1|Cutting|
-|2||||||
-|3||||||
-|4||||||
-|5||||||
-|6|Wooden pieces|Plywood|5cm * 5cm|5| cutting and drilling holes|
-|7|Micro Controller|Arduino Mega|AT2560|1|-|
-|8||||||
-|9|Servo Motor SG-90|-|4.8V, 1.8 kg-cm|1|-|
-|||||||
-|11|LCD module|LCD 1602|16 characters * 2 lines, 5V|1|-|
-|12|Bluetooth module|HC-05|32 bit MCU, 2.4 GHz support, leakage current 5mA|1|-| 
+|1|Micro Controller|Arduino Mega|AT2560|1|-|
+|2|LCD module|LCD 1602|16 characters * 2 lines, 5V|1|-|
+|3|Bluetooth module|HC-05|32 bit MCU, 2.4 GHz support, leakage current 5mA|1|-| 
+|4|Jumper wires|-|-|25|-|
+|5|Plectrum|rubber|0.38mm to 1.5mm thick|4|-| 
+|6|Servo Motor SG-90|-|4.8V, 1.8 kg-cm|4|-|
+|7|Wooden pieces|Plywood|5cm * 5cm|5| cutting and drilling holes|
+|8|Servo Motor TS-53|-|4.8V,3.02 kg-cm|2|-|
+|9|LED bulbs|Light emitting diodes|RYGB colours of wavelength 633nm|22|-|
+|10|Resistors|Carbon|1k ohms|22|-|
+|11|Breadboard|-|Solderless board|1|-|
+|12|LCD module|LCD 1602|16 characters * 2 lines, 5V|1|-|
+
  
