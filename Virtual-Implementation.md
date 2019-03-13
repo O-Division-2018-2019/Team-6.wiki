@@ -3,10 +3,10 @@
 
 |Sl. no.|Part Name|Material with which part is made of|Description|Quantity|Fabrication| 
 |-------|---------|-----------------------------------|-----------|--------|-----------| 
-|1||||||
-|2|Micro Controller|Arduino Mega|AT2560|1|-|
-|4|LCD module|LCD 1602|16 characters * 2 lines, 5V|1|-|
-|5|Bluetooth module|HC-05|32 bit MCU, 2.4 GHz support, leakage current 5mA|1|-| 
+|1|Micro Controller|Arduino Mega|AT2560|1|-|
+|2|LCD module|LCD 1602|16 characters * 2 lines, 5V|1|-|
+|3|Bluetooth module|HC-05|32 bit MCU, 2.4 GHz support, leakage current 5mA|1|-| 
+|4|Jumper wires|-|-|25|-|
 
 
 **2. Playing Music** 
@@ -15,6 +15,7 @@
 |-------|---------|-----------------------------------|-----------|--------|-----------| 
 |1|Plectrum|rubber|0.38mm to 1.5mm thick|4|-| 
 |2|Servo Motor SG-90|-|4.8V, 1.8 kg-cm|1|-|
+|3|Wooden pieces|Plywood|5cm * 5cm|5| cutting and drilling holes|
 
 **3. Notification**
 
