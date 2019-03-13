@@ -40,7 +40,7 @@
    ![](https://user-images.githubusercontent.com/47130704/53712817-7adae000-3e6e-11e9-9e5b-a305c3efb8dd.jpg) 
 
 ### 3. Play Music 
-   ![](https://user-images.githubusercontent.com/47130704/53712834-9c3bcc00-3e6e-11e9-83a8-adce62288cf3.jpg)  
+   ![](https://user-images.githubusercontent.com/47131031/54300074-25c36a80-45e2-11e9-9277-97b5e078aa49.png)
 
 # Virtual Integration 
 ## Assembly of 3D modelling 
