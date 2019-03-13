@@ -44,6 +44,9 @@
 
 # Virtual Integration 
 ## Assembly of 3D modelling 
+## Circuit diagram
+
+   ![](https://user-images.githubusercontent.com/47131031/54304004-3f68b000-45ea-11e9-9a95-dd532cb65cc3.png)
 
 
 ## Bill of Materials(BOM) 
