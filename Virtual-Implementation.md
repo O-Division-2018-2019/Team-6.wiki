@@ -34,7 +34,7 @@
 
 ## Electronic Circuit Diagrams of Sub systems
 ### 1. User Input
- ![](https://user-images.githubusercontent.com/47130704/53712792-55e66d00-3e6e-11e9-9049-15859e0f3cfd.jpg)
+ ![](https://user-images.githubusercontent.com/47131031/54299675-67074a80-45e1-11e9-8d4e-25a1a2975d99.png)
 
 ### 2. Notification 
    ![](https://user-images.githubusercontent.com/47130704/53712817-7adae000-3e6e-11e9-9e5b-a305c3efb8dd.jpg) 
