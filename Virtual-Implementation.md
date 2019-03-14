@@ -57,7 +57,7 @@
 
 ### 1.User Input
 
-   
+   ![](https://user-images.githubusercontent.com/47131031/54330525-212ba000-463c-11e9-9856-e2a4b1e42691.png)
   
 ### 2. Play Music
   
