@@ -16,7 +16,9 @@
 
 **3.notification**
 ### Bill of Materials of each subsystem(BOM) 
+
 **1. User inputs**
+
 |Sl. no.|Part Name|Material with which part is made of|Description|Quantity|Fabrication| 
 |-------|---------|-----------------------------------|-----------|--------|-----------| 
 |1|Micro Controller|Arduino Mega|AT2560|1|-|
