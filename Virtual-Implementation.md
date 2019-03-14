@@ -6,8 +6,13 @@
 
 
 **2.play music**
+**Chord**
 
 ![Screenshot (2)](https://user-images.githubusercontent.com/47130991/54327400-03583e00-4630-11e9-94fe-36e9963232b0.png)
+
+**String**
+
+![Screenshot (1)](https://user-images.githubusercontent.com/47131063/54331587-9bf6ba00-4640-11e9-9463-b926565d9cfc.png)
 
 **3.notification**
 
