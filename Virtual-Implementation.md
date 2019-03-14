@@ -15,8 +15,7 @@
 |-------|---------|-----------------------------------|-----------|--------|-----------| 
 |1|Plectrum|rubber|0.38mm to 1.5mm thick|4|-| 
 |2|Servo Motor SG-90|-|4.8V, 1.8 kg-cm|4|-|
-|3|Wooden pieces|Plywood|5cm * 5cm|5| cutting and drilling holes|
-|4|Servo Motor TS-53|-|4.8V,3.02 kg-cm|2|-|
+|3|Servo Motor TS-53|-|4.8V,3.02 kg-cm|2|-|
 
 **3. Notification**
 
@@ -59,11 +58,10 @@
 |4|Jumper wires|-|-|25|-|
 |5|Plectrum|rubber|0.38mm to 1.5mm thick|4|-| 
 |6|Servo Motor SG-90|-|4.8V, 1.8 kg-cm|4|-|
-|7|Wooden pieces|Plywood|5cm * 5cm|5| cutting and drilling holes|
-|8|Servo Motor TS-53|-|4.8V,3.02 kg-cm|2|-|
-|9|LED bulbs|Light emitting diodes|RYGB colours of wavelength 633nm|22|-|
-|10|Resistors|Carbon|1k ohms|22|-|
-|11|Breadboard|-|Solderless board|1|-|
-|12|LCD module|LCD 1602|16 characters * 2 lines, 5V|1|-|
+|7|Servo Motor TS-53|-|4.8V,3.02 kg-cm|2|-|
+|8|LED bulbs|Light emitting diodes|RYGB colours of wavelength 633nm|22|-|
+|9|Resistors|Carbon|1k ohms|22|-|
+|10|Breadboard|-|Solderless board|1|-|
+|11|LCD module|LCD 1602|16 characters * 2 lines, 5V|1|-|
 
  
