@@ -1,6 +1,12 @@
 ### 3d
 **1.User Input**
 
+**2.play music**
+![](![Screenshot (2)](https://user-images.githubusercontent.com/47130991/54327400-03583e00-4630-11e9-94fe-36e9963232b0.png))
+
+**3.notification**
+
+
 |Sl. no.|Part Name|Material with which part is made of|Description|Quantity|Fabrication| 
 |-------|---------|-----------------------------------|-----------|--------|-----------| 
 |1|Micro Controller|Arduino Mega|AT2560|1|-|
@@ -15,7 +21,8 @@
 |-------|---------|-----------------------------------|-----------|--------|-----------| 
 |1|Plectrum|rubber|0.38mm to 1.5mm thick|4|-| 
 |2|Servo Motor SG-90|-|4.8V, 1.8 kg-cm|4|-|
-|3|Servo Motor TS-53|-|4.8V,3.02 kg-cm|2|-|
+|3|Servo Motor TS-53|-|4.8V,3.02 kg-cm|2|-|\
+|4|
 
 **3. Notification**
 
