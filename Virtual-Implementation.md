@@ -15,12 +15,12 @@
 ![Screenshot (1)](https://user-images.githubusercontent.com/47131063/54331587-9bf6ba00-4640-11e9-9463-b926565d9cfc.png)
 
 **3.notification**
-
-
+### Bill of Materials of each subsystem(BOM) 
+**1. User inputs**
 |Sl. no.|Part Name|Material with which part is made of|Description|Quantity|Fabrication| 
 |-------|---------|-----------------------------------|-----------|--------|-----------| 
 |1|Micro Controller|Arduino Mega|AT2560|1|-|
-|2|LCD module|LCD 1602|16 characters * 2 lines, 5V|1|-|
+|2|LCD module|LCD 1602|16 characters|5V|1|-|
 |3|Bluetooth module|HC-05|32 bit MCU, 2.4 GHz support, leakage current 5mA|1|-| 
 |4|Jumper wires|-|-|25|-|
 
@@ -31,8 +31,8 @@
 |-------|---------|-----------------------------------|-----------|--------|-----------| 
 |1|Plectrum|rubber|0.38mm to 1.5mm thick|4|-| 
 |2|Servo Motor SG-90|-|4.8V, 1.8 kg-cm|4|-|
-|3|Servo Motor TS-53|-|4.8V,3.02 kg-cm|2|-|\
-|4|
+|3|Servo Motor TS-53|-|4.8V,3.02 kg-cm|2|-|
+
 
 **3. Notification**
 
