@@ -44,7 +44,7 @@
  ![](https://user-images.githubusercontent.com/47131031/54299675-67074a80-45e1-11e9-8d4e-25a1a2975d99.png)
 
 ### 2. Notification 
-   ![](https://user-images.githubusercontent.com/47130704/53712817-7adae000-3e6e-11e9-9e5b-a305c3efb8dd.jpg) 
+  ![](https://user-images.githubusercontent.com/47131031/54327914-f4728b00-4631-11e9-8fd9-90e224d749d3.png)
 
 ### 3. Play Music 
    ![](https://user-images.githubusercontent.com/47131031/54300074-25c36a80-45e2-11e9-9277-97b5e078aa49.png)
