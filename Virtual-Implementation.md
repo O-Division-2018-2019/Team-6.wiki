@@ -55,13 +55,16 @@
 
 ## Flow chart of subsystem
 
-### 1.User Input
+### 1.Notification
 
    ![](https://user-images.githubusercontent.com/47131031/54330525-212ba000-463c-11e9-9856-e2a4b1e42691.png)
   
-### 2. Play Music
+### 2.Play Music
   
    ![](https://user-images.githubusercontent.com/47131031/54328026-621eb700-4632-11e9-8c68-c6d903be78ac.png)
+
+### 3.User Input
+
 
 # Virtual Integration 
 ## Assembly of 3D modelling 
