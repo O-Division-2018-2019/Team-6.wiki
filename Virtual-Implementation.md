@@ -65,6 +65,8 @@
 
 ### 3.User Input
 
+   ![](https://user-images.githubusercontent.com/47131031/54330786-1c1b2080-463d-11e9-903a-87b74f1c7ac8.png)
+
 
 # Virtual Integration 
 ## Assembly of 3D modelling 
