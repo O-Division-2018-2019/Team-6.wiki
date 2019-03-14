@@ -1,10 +1,14 @@
 ### 3d
+
 **1.User Input**
+
+![Screenshot (64)](https://user-images.githubusercontent.com/47130991/54329990-0bb57680-463a-11e9-9a85-22ca2e991983.png)
 
 
 
 **2.play music**
-![](![Screenshot (2)](https://user-images.githubusercontent.com/47130991/54327400-03583e00-4630-11e9-94fe-36e9963232b0.png))
+
+![Screenshot (2)](https://user-images.githubusercontent.com/47130991/54327400-03583e00-4630-11e9-94fe-36e9963232b0.png)
 
 **3.notification**
 
