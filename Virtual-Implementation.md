@@ -38,6 +38,7 @@
 |1|Plectrum|rubber|0.38mm to 1.5mm thick|4|-| 
 |2|Servo Motor SG-90|-|4.8V, 1.8 kg-cm|4|-|
 |3|Servo Motor TS-53|-|4.8V,3.02 kg-cm|2|-|
+|4|C column|wood|20*5 inch|-|-|
 
 
 **3. Notification**
