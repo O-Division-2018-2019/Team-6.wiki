@@ -12,7 +12,8 @@
 
 **String**
 
-![picc](https://user-images.githubusercontent.com/47131063/54441439-c8a2f280-4762-11e9-8f3a-a9e6ba524ac7.png)
+![string](https://user-images.githubusercontent.com/47131063/54478136-19831b80-4835-11e9-9262-0d4e55f7e41b.png)
+
 
 
 **3.notification**
@@ -39,7 +40,7 @@
 |2|Servo Motor SG-90|-|4.8V, 1.8 kg-cm|4|-|
 |3|Servo Motor TS-53|-|4.8V,3.02 kg-cm|2|-|
 |4|C column|wood|20*5 inch|-|-|
-
+|5|Nuts and bolts|steel|-|-|-|
 
 **3. Notification**
 
