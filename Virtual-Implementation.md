@@ -16,6 +16,9 @@
 
 
 **3.notification**
+
+![Screenshot (2)](https://user-images.githubusercontent.com/47131148/54471881-2298cc00-47e6-11e9-9671-0e9b3f170a8c.png)
+
 ### Bill of Materials of each subsystem(BOM) 
 
 **1. User inputs**
