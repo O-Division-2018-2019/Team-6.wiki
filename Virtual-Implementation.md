@@ -83,6 +83,9 @@
 
 # Virtual Integration 
 ## Assembly of 3D modelling 
+
+  ![Screenshot (67)](https://user-images.githubusercontent.com/47130991/57322444-29c2c300-7121-11e9-9354-45fbc2bb332c.png)
+
 ## Circuit diagram
 
    ![](https://user-images.githubusercontent.com/47131031/54304004-3f68b000-45ea-11e9-9a95-dd532cb65cc3.png)
