@@ -67,7 +67,7 @@ Design a robot which plays Acoustic guitar for an upcoming event to entertain au
 1. The robot should play minimum of 3 minutes.
 1. The weight should not exceed 2kg.
 1. It will be operated by people of age 17 or more. 
-1. It should work on 2 types of strings.
+1. It should work on at least 1 types of strings.
 
 _Problem definition version 1.2_
  
@@ -75,7 +75,6 @@ Design a robot which plays Acoustic guitar for upcoming event to entertain audie
 
 ### Establish Functions
 1. Indication while shifting from one music to the other.
-1. Display screen attached to the robot.
 1. The robot greets before the performance.
 1. Beats must be played as instructed by the user.
 1. Robot should be remote controlled.
@@ -84,5 +83,5 @@ Design a robot which plays Acoustic guitar for upcoming event to entertain audie
 
  _Problem definition version 1.3_
 
-Design a robot which plays Acoustic guitar for upcoming event to entertain audience which is compact in size and detachable from guitar.The cost of it should not exceed 4000.The weight should be less than 2kg.It should play music of at least 3 minutes. It should be operated by people above the age group of 17.And the robot can play on 2 types of strings. The robot has a feature where in it greets the audience. Different beats will played as instructed by user. A display screen will be attached as an extra feature to the bot. An indication will be provided when music shifts. The volume and some other things will be remote controlled.                         
+Design a robot which plays Acoustic guitar for upcoming event to entertain audience which is compact in size and detachable from guitar.The cost of it should not exceed 4000.The weight should be less than 2kg.It should play music of at least 3 minutes. It should be operated by people above the age group of 17.And the robot can play on 1 type of strings. The robot has a feature where in it greets the audience. Different beats will played as instructed by user. An indication will be provided when music shifts. The volume and some other things will be remote controlled.                         
  
