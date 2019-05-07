@@ -61,10 +61,10 @@
  ![](https://user-images.githubusercontent.com/47131031/54299675-67074a80-45e1-11e9-8d4e-25a1a2975d99.png)
 
 ### 2. Notification 
-  ![](https://user-images.githubusercontent.com/47131031/54327914-f4728b00-4631-11e9-8fd9-90e224d749d3.png)
+ ![](https://user-images.githubusercontent.com/47131031/54327914-f4728b00-4631-11e9-8fd9-90e224d749d3.png)
 
 ### 3. Play Music 
-   ![](https://user-images.githubusercontent.com/47131031/54300074-25c36a80-45e2-11e9-9277-97b5e078aa49.png)
+ ![](https://user-images.githubusercontent.com/47131031/54300074-25c36a80-45e2-11e9-9277-97b5e078aa49.png)
 
 ## Flow chart of subsystem
 
@@ -98,10 +98,9 @@
 |4|Jumper wires|-|-|25|-|
 |5|Plectrum|rubber|0.38mm to 1.5mm thick|4|-| 
 |6|Servo Motor SG-90|-|4.8V, 1.8 kg-cm|4|-|
-|7|Servo Motor TS-53|-|4.8V,3.02 kg-cm|2|-|
-|8|LED bulbs|Light emitting diodes|RYGB colours of wavelength 633nm|22|-|
-|9|Resistors|Carbon|1k ohms|22|-|
-|10|Breadboard|-|Solderless board|1|-|
-|11|LCD module|LCD 1602|16 characters * 2 lines, 5V|1|-|
+|7|LED bulbs|Light emitting diodes|RYGB colours of wavelength 633nm|22|-|
+|8|Resistors|Carbon|1k ohms|22|-|
+|9|Breadboard|-|Solderless board|1|-|
+|10|LCD module|LCD 1602|16 characters * 2 lines, 5V|1|-|
 
  
