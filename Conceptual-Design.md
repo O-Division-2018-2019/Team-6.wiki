@@ -11,10 +11,12 @@
 
 
 ### List of main functions of the system.
+1.Switch on the robot
 1. Indication while shifting from one song to another
 1. Beats are played as coded
 1. Robot should be remote controlled
 
+1. Switch on the robot
 |User action|System behaviour|
 |-----------|----------------|
 |On the robot||
