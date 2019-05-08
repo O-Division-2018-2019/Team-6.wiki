@@ -11,32 +11,19 @@
 
 
 ### List of main functions of the system.
-1. Splash screen
-1. Display screen
 1. Indication while shifting from one song to another
-1. Beats must be played as instructed
+1. Beats are played as coded
 1. Robot should be remote controlled
-
-### User interaction-system behaviour table
-1. Splash screen
 
 |User action|System behaviour|
 |-----------|----------------|
 |On the robot||
-||Play : Welcome|
 ||Start the music|
 
-2. Display screen
+2. Indication while shifting from one song to another
 
 |User action|System behaviour|
 |-----------|----------------|
-||Display the music played|
-
-3. Indication while shifting from one song to another
-
-|User action|System behaviour|
-|-----------|----------------|
-||Sense the completion of one music|
 ||Start the music|
 
 4. Beats must be played as instructed
