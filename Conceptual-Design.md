@@ -64,5 +64,8 @@
 |Controlling machine|IR module|Bluetooth module|||
 
 
+##### Conceptual Design 1
+
+
 
 
