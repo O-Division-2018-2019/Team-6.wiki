@@ -26,7 +26,7 @@
 |-----------|----------------|
 ||Start the music|
 
-4. Beats must be played as instructed
+3. Beats must be played as instructed
 
 |User action|System behaviour|
 |-----------|----------------|
@@ -34,7 +34,7 @@
 ||Accept the instruction|
 ||Play the music|
 
-5. Robot should be remote controlled
+4. Robot should be remote controlled
 
 |User action|System behaviour|
 |-----------|----------------|
