@@ -64,7 +64,12 @@
 |Controlling machine|IR module|Bluetooth module|||
 
 
-##### Conceptual Design 1
+#### Conceptual Design 1
+
+![IMG-20190503-WA0028](https://user-images.githubusercontent.com/47131063/57344921-b17ef080-7166-11e9-8e13-00b6ff87b2a5.jpg)
+
+#### Conceptual Design 2
+
 
 
 
