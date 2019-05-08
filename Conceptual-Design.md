@@ -22,13 +22,13 @@
 |On the robot||
 ||Start the music|
 
-2. Indication while shifting from one song to another
+1. Indication while shifting from one song to another
 
 |User action|System behaviour|
 |-----------|----------------|
 ||Start the music|
 
-3. Beats must be played as coded
+2. Beats must be played as coded
 
 |User action|System behaviour|
 |-----------|----------------|
@@ -36,7 +36,7 @@
 ||Accept the code|
 ||Play the music|
 
-4. Robot should be remote controlled
+3. Robot should be remote controlled
 
 |User action|System behaviour|
 |-----------|----------------|
