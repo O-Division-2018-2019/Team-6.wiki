@@ -26,12 +26,12 @@
 |-----------|----------------|
 ||Start the music|
 
-3. Beats must be played as instructed
+3. Beats must be played as coded
 
 |User action|System behaviour|
 |-----------|----------------|
 |Input the beat notations||
-||Accept the instruction|
+||Accept the code|
 ||Play the music|
 
 4. Robot should be remote controlled
